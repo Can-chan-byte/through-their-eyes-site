@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Through Their Eyes emblem">
+  <rect width="512" height="512" rx="96" fill="#142B4A"/>
+  <!-- Contemporary horizon & topographic discovery lens mark -->
+  <rect x="44" y="44" width="424" height="424" rx="64" fill="none" stroke="#315DD8" stroke-width="8" stroke-opacity="0.55"/>
+  <!-- Topographic horizon arc (Amber) -->
+  <path d="M108 214 Q256 124 404 214" fill="none" stroke="#E7A34D" stroke-width="18" stroke-linecap="round"/>
+  <!-- Architectural discovery strata lines (Cool off-white) -->
+  <path d="M116 286 L256 244 L396 286" fill="none" stroke="#F4F6FA" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M148 344 L256 312 L364 344" fill="none" stroke="#F4F6FA" stroke-width="12" stroke-linecap="round" stroke-linejoin="round" stroke-opacity="0.72"/>
+  <circle cx="256" cy="204" r="14" fill="#E7A34D"/>
+</svg>
