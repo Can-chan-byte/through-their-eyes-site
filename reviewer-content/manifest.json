@@ -2,7 +2,7 @@
   "formatVersion": "tte-static-reviewer-v1",
   "releaseChannel": "pre_release_review",
   "publicPublicationLocked": true,
-  "generatedAt": "2026-12-29T17:35:04.731Z",
+  "generatedAt": "2026-12-30T00:00:00Z",
   "books": [
     {
       "bookSlug": "genesis",
@@ -65,6 +65,59 @@
         50
       ],
       "excludedHoldCount": 509
+    },
+    {
+      "bookSlug": "exodus",
+      "book": "Exodus",
+      "studyCount": 31,
+      "dataFile": "books/exodus.json",
+      "sha256": "da3b02a6cd5b27e9102088338d08814167db6d44cef18cf610b9fe2071d6d845",
+      "packageVersion": "exodus-2026-12-30-contextual-site-preview",
+      "compiledAt": "2026-12-30T00:00:00Z",
+      "coveredChapters": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40
+      ],
+      "excludedHoldCount": 7
     }
-  ]
+  ],
+  "statusNote": "Unlisted Through Their Eyes site preview: Genesis (134 contextual studies) and Exodus (31 contextual studies). Exodus includes bounded comparative evidence, source-access notes, and excludes unsupported enrichment claims. The site-wide pre-release designation remains unchanged."
 }
