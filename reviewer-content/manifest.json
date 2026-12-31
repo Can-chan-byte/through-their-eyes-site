@@ -69,10 +69,10 @@
     {
       "bookSlug": "exodus",
       "book": "Exodus",
-      "studyCount": 31,
+      "studyCount": 168,
       "dataFile": "books/exodus.json",
-      "sha256": "da3b02a6cd5b27e9102088338d08814167db6d44cef18cf610b9fe2071d6d845",
-      "packageVersion": "exodus-2026-12-30-contextual-site-preview",
+      "sha256": "6db4dd8e8619ff1bb2a0ce038123488d8644bed44e3df28c9bbd38ed43414250",
+      "packageVersion": "exodus-2026-12-30-passage-reader-preview",
       "compiledAt": "2026-12-30T00:00:00Z",
       "coveredChapters": [
         1,
@@ -119,5 +119,5 @@
       "excludedHoldCount": 7
     }
   ],
-  "statusNote": "Unlisted Through Their Eyes site preview: Genesis (134 contextual studies) and Exodus (31 contextual studies). Exodus includes bounded comparative evidence, source-access notes, and excludes unsupported enrichment claims. The site-wide pre-release designation remains unchanged."
+  "statusNote": "Unlisted Through Their Eyes preview: Genesis (134 contextual studies) and Exodus (168 passage-level studies across all 40 chapters). Existing evidence limitations retained. Pre-release designation unchanged."
 }
